@@ -1,0 +1,9 @@
+.scroll-reveal {
+  will-change: transform, opacity;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+

@@ -1,0 +1,17 @@
+/* Global Smooth Scroll Behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* prevent scroll animation on initial load for better performance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  .scroll-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
